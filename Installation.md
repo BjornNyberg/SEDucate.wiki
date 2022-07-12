@@ -6,7 +6,7 @@
 
     *Note* - Make sure to check the "Show also experimental plugins" option available under the settings tab of the Plugin Manager.
 
-4. **Activate the Processing Toolbox.** View -> Panels -> Processing Toolbox Panel. 
+4. **Activate the Processing Toolbox.** Processing -> Toolbox (or Ctrl + Alt + T). 
 
 ## Windows
 5. Find SEDucate plugin in the Processing Toolbox Panel and select **SEDucate -> Configure -> Configure SEDucate**
