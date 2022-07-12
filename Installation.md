@@ -13,6 +13,9 @@
 6. A pop-up window will be displayed warning the user that python modules will be installed. **Select 'Yes'**
 7. SEDucate is now installed!
 
+![Installation](https://user-images.githubusercontent.com/37108459/178558091-c39f414c-1d33-4478-b092-4afe5c7701f8.gif)
+
+
 ## Mac OS or Manual
 5. **Install the necessary python modules manually.** See the official Python instructions [here](https://packaging.python.org/tutorials/installing-packages/)
 
