@@ -31,9 +31,3 @@ Below are the scripts of the SEDucate plugin with a description of each input pa
 
 4. **Print Layout Template** - Based on the extent of the sedimentary logs, create a print layout to create student exercises. The print layout is generated with a random number of letters and numbers and can be found under project -> layouts.  
 
-
-***
-## User Guide
-
-## QGIS Basics
-[![QGIS Basics](https://img.youtube.com/vi/NHolzMgaqwE/0.jpg)](https://www.youtube.com/watch?v=NHolzMgaqwE)
