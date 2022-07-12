@@ -2,7 +2,7 @@
 
 Below are the scripts of the SEDucate plugin with a description of each input parameter.
 
-1. **Configure SEDucate** - Used to install the necessary modules needed to run the SEDucate toolbox. See installation guidelines [here.](https://github.com/BjornNyberg/NetworkGT/wiki/1.-Digitising-Tools)
+1. **Configure SEDucate** - Used to install the necessary modules needed to run the SEDucate toolbox. See installation guidelines [here.](https://github.com/BjornNyberg/SEDucate/wiki/Installation)
 2. **Load Example** - Load an example depositional environment map to create the sedimentary logs.
 
      1. *Choose an example...* - Select an example from the dropdown list to choose that premade depositional environment map.
