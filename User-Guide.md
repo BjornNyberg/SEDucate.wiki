@@ -100,7 +100,7 @@ There are several different methods to create a raster map. In this tutorial we 
 ## Step 3 - Edit the new vector layer
 Here we will create the different depositional environments based on the basemap. In this example we will map a simple channel belt and floodplain environment. 
 
-_**Note** - The raster image requires the correct code corresponding to each environment for the algorithm to recognize which sedimentary log sequence to create. Current subenvironments supported are listed in the Table below. This list can be expanded and include more subenvironments or facies by editing the csv file located in the SEDucate plugin folder of QGIS. The environment parameter contains the sedimentary structures to apply to a given environment based on grainsize distributions._ 
+_**Note** - The raster image requires the correct code corresponding to each environment for the algorithm to recognize which sedimentary log sequence to create. Current environments supported by SEDucate are listed in the Table below (to add environments see this [section](https://github.com/BjornNyberg/SEDucate/wiki/User-Guide#create-new-sedimentary-log))._ 
 
 <img src="https://github.com/BjornNyberg/SEDucate/blob/main/Images/codes.jpg" width="800" height="350">
 
@@ -133,5 +133,46 @@ Once the map has been vectorize, we need to convert it to a raster using standar
 
 ![Media13](https://user-images.githubusercontent.com/37108459/178727698-e4c05428-e6aa-4b49-aab9-5a0948cf4123.gif)
 
-# Create New Sedimentary Log
+# Create New Sedimentary Log Sequence
+If we want to create a new depositional environment, facies association or facies in the vertical sequence of a sedimentary log there are two additional tools available in the SEDucate plugin. 
+
+_Note - The current implementation of SEDucate will require the new depositional environments to be mapped in a plan-view perspective in order to generate the vertical sequence of environments based on Walthers Law._
+
+## Create New Environment
+For instance, if we wanted to further subdivide the environment of the shoreface into lower and upper shoreface we would apply the following procedure. 
+
+1. Click the '5. Create New Environment' script.
+2. Write 'Lower Shoreface' for the 'Name' field.
+3. Select a 'Start Grainsize' of 'v. fine'.
+4. Select a 'Min Grainsize' of 'v. fine'.
+5. Select a 'Max Grainsize' of 'Medium.
+6. Select a thickness of 3 (measured in plot units).
+7. Select a 'Coarsening Upwards' trend.
+8. Select a 'Sharp' contact.
+
+The parameters defined above describe the basic grainsize profile and trend of the sedimentary log. To add sedimentary structures to the grainsize profile use the Advanced Parameters dropdown menu.
+
+9. In this example we will select the '...' option for the 'Fine Grainsize Structures' and the 'Medium Grainsize Structures' parameters.
+10. Select the 'hcs' button for hummocky cross-stratification and click 'OK'. This will now provide the algorithm with sedimentary structures that would be expected within that environment at that grainsize. 
+11. Click 'Run'
+
+Once the algorithm is complete there will be a new message saying 'INFO - New x environment created with a raster code of x.' This new raster code has been added to the Table mentioned in the previous section. Now you can create a [new sedimentary environments map](https://github.com/BjornNyberg/SEDucate/wiki/User-Guide#create-new-sedimentary-maps) that contains the new raster code to apply the new depositional environment into a sedimentary log sequence. 
+
+
+## Delete Depositional Environment
+
+To delete a a depositional environment profile use the '6. Delete Environment' tool. Select the environment that you wish to delete and press run.
+
+_**Important** - This step is permanent and cannot be reversed._
+
+## Adding Sedimentary Structures
+
+To add new sedimentary structures not currently available in the SEDucate plugin for the creation of a new depositional environment, you need to use the following steps:
+
+1. Navigate to the QGIS plugin directory - normally available at _C:\Users\username\AppData\Roaming\QGIS\QGIS3\profiles\default\python\plugins\seducate_
+2. Find the structures folder
+3. Copy and paste a new sedimentary structure into the folder as a 155x33px jpg image.
+
+
+
 
