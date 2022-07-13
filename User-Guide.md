@@ -4,6 +4,8 @@ The aim of this user guide is to give an overview of the tools available in SEDu
 
 The workflow for creating tailored sedimentary log exercises is simple requiring 1. loading a sedimentary environments map, 2. creating the sedimentary logs and 3. creating paleogeographic maps for the students to interpret. The following sections provide a guide to achieving those steps.
 
+# Getting Started...
+
 ## Step 1 - Load Example
 
 In the first step we will load an example that has mapped the extent of depositional environments using the '2. Load Example'. We will use an example of the lower Brahmaputra in Bangladesh showing a distribution of channel belts and floodplain environments. Use the following options :
@@ -70,3 +72,5 @@ This will save a new image containing the contents of the current map view. For 
 ![Media6 (1)](https://user-images.githubusercontent.com/37108459/178708982-21bd58f0-02b3-4fc1-b4e1-1536d30b2198.gif)
 
 <img src="https://github.com/BjornNyberg/SEDucate/blob/main/Images/map_example.jpg" width="2000" height="400">
+
+# Creating your own sedimentary maps
