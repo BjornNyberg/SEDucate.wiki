@@ -120,3 +120,9 @@ Once the map has been vectorize, we need to convert it to a raster Map using sta
 8. Select 11 for the 'Assign a specified nodata value to output bands [optional]'. The value of 11 corresponds to a nodata value used by SEDucate (see Table). 
 9. Click Run
 10. Once the raster map has been created, follow the original [step 2](https://github.com/BjornNyberg/SEDucate/wiki/User-Guide#step-2---create-sedimentary-logs) in the creation of the sedimentary logs. 
+
+![Media14](https://user-images.githubusercontent.com/37108459/178726994-2ef59f57-e521-44a2-b90b-46a4d0f9db76.gif)
+
+![Media13](https://user-images.githubusercontent.com/37108459/178727698-e4c05428-e6aa-4b49-aab9-5a0948cf4123.gif)
+
+
