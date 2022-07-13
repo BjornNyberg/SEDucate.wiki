@@ -108,13 +108,15 @@ _**Note** - The raster image requires the correct code corresponding to each env
 5. Once all the features have been added, click the 'Toggle Editing' button again and save the edits.
 
 ## Step 4 - Rasterize the map
+Once the map has been vectorize, we need to convert it to a raster Map using standard GIS tools. 
 
 1. Search for the 'Rasterize' tool in the Processing Toolbox. 
 2. Select the Input Layer as the new vector layer from step 2.
-3. Select the 'ID' field for the parameter 'Field to use for a burn-in value [optional]'
+3. Select the 'ID' field for the parameter 'Field to use for a burn-in value [optional]'. This will specify which value of the polygon feature attributes will be used for the raster map.
 4. Select 'Pixels' in the 'Output raster size units' dropdown menu. This specifies that we will define the size of the new raster based on user-specified number of pixels that are defined in steps 5 and 6.
 5. Select 1000 for the 'Width/Horizontal resolution' parameter.
 6. Select 1000 for the 'Height/Vertical resolution' parameter.
 7. For the 'Output extent' parmater select the '...' dropdown menu -> 'Calculate from Layer' -> Select the newly created layer from step 2.
-8. Select 11 for the 'Assign a specified nodata value to output bands [optional]'.
+8. Select 11 for the 'Assign a specified nodata value to output bands [optional]'. The value of 11 corresponds to a nodata value used by SEDucate (see Table). 
 9. Click Run
+10. Once the raster map has been created, follow the original [step 2](https://github.com/BjornNyberg/SEDucate/wiki/User-Guide#step-2---create-sedimentary-logs) in the creation of the sedimentary logs. 
