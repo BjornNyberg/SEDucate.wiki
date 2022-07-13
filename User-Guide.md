@@ -9,7 +9,7 @@ The workflow for creating tailored sedimentary log exercises is simple requiring
 In the first step we will load an example that has mapped the extent of depositional environments using the '2. Load Example'. We will use an example of the lower Brahmaputra in Bangladesh showing a distribution of channel belts and floodplain environments. Use the following options :
 
 1. Load Example
-2. Choose an example...(optional) -> example_1.tif
+2. Choose an example...[optional] -> example_1.tif
 3. Load Google Satellite Basemap -> checked
 
 Make sure to check the Load Google Satellite Basemap to show the background satellite imagery within the map view! 
@@ -36,4 +36,11 @@ _Note that if the 'Output Image Folder' or the 'Sedimentary Logs' field are left
 
 ![Media2](https://user-images.githubusercontent.com/37108459/178697805-b89d3bd0-c0fb-45b4-a39e-2d97716cd96e.gif)
 
+Each sedimentary log is individually saved in the user specified 'Output Image Folder' as jpg files. For ease of use, the sedimentary logs are also combined into 5 sedimentary log sections starting with the naming logs_x_x.jpg. 
+
+
+
+## Create Print Layout
+
+The aim of this third and last step is to create a template 
 
