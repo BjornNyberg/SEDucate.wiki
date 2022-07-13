@@ -75,7 +75,7 @@ This will save a new image containing the contents of the current map view. For 
 
 # Custom Sedimentary Maps
 
-The example sedimentary maps provided in the SEDucate plugin may not be suitable for a particular course curriculum or another modern example is more appropriate to align the field-work with the practicals and material being taught in the classroom. In that case, it may be useful to create your own sedimentary map using the following steps.
+If the [example](https://github.com/BjornNyberg/SEDucate/wiki/User-Guide#step-1---load-example) sedimentary maps provided in the SEDucate plugin are not suitable for a particular course curriculum, a custom map can also be created. This is achived in the following steps.
 
 ## Step 1 - Load a Basemap
 
