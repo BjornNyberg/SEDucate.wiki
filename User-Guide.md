@@ -73,7 +73,7 @@ This will save a new image containing the contents of the current map view. For 
 
 <img src="https://github.com/BjornNyberg/SEDucate/blob/main/Images/map_example.jpg" width="2000" height="400">
 
-# Custom Sedimentary Maps
+# Create New Sedimentary Maps
 
 If the [example](https://github.com/BjornNyberg/SEDucate/wiki/User-Guide#step-1---load-example) sedimentary maps provided in the SEDucate plugin are not suitable for a particular course curriculum, a custom map can also be created. This is achived in the following steps.
 
@@ -133,4 +133,5 @@ Once the map has been vectorize, we need to convert it to a raster using standar
 
 ![Media13](https://user-images.githubusercontent.com/37108459/178727698-e4c05428-e6aa-4b49-aab9-5a0948cf4123.gif)
 
+# Create New Sedimentary Logs
 
