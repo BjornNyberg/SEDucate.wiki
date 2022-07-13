@@ -85,6 +85,8 @@ The basemap is used as a reference map to digitize the sedimentary environments 
 2. Check the 'Load Google Satellite Basemap' option -> Run
 3. Zoom to a desired location for mapping.
 
+![Media11](https://user-images.githubusercontent.com/37108459/178728298-72d2bb0c-1c7e-4427-a547-20e854f126df.gif)
+
 ## Step 2 - Create a new vector layer
 There are several different methods to create a raster map. In this tutorial we will show how to first create a vector file and convert that to a raster map for the SEDucate plugin using standard GIS tools. This is achieved by using the following procedure:
 
@@ -92,6 +94,8 @@ There are several different methods to create a raster map. In this tutorial we 
 2. Select a File name
 3. Select 'Polygon' for the Geometry type field.
 4. Select 'OK'
+
+![Media12](https://user-images.githubusercontent.com/37108459/178728655-01ba7164-d694-4cc1-ba38-93299f963e62.gif)
 
 ## Step 3 - Edit the new vector layer
 Here we will create the different depositional environments based on the basemap. In this example we will map a simple channel belt and floodplain environment. 
@@ -107,13 +111,15 @@ _**Note** - The raster image requires the correct code corresponding to each env
 4. In the popup window of the Feature Attributes write the corresponding number of the environment that is mapped. In this simple case we will use code of 1 for the channel belt and a code of 2 for the floodplain. 
 5. Once all the features have been added, click the 'Toggle Editing' button again and save the edits.
 
+![Media_13](https://user-images.githubusercontent.com/37108459/178729915-ebbf6077-2cad-486c-b08c-f526e03cf753.gif)
+
 ## Step 4 - Rasterize the map
-Once the map has been vectorize, we need to convert it to a raster Map using standard GIS tools. 
+Once the map has been vectorize, we need to convert it to a raster using standard GIS tools. 
 
 1. Search for the 'Rasterize' tool in the Processing Toolbox. 
 2. Select the Input Layer as the new vector layer from step 2.
 3. Select the 'ID' field for the parameter 'Field to use for a burn-in value [optional]'. This will specify which value of the polygon feature attributes will be used for the raster map.
-4. Select 'Pixels' in the 'Output raster size units' dropdown menu. This specifies that we will define the size of the new raster based on user-specified number of pixels that are defined in steps 5 and 6.
+4. Select 'Pixels' in the 'Output raster size units' dropdown menu. This specifies that we will define the size of the new raster based on a user-specified number of pixels that are defined in steps 5 and 6 below.
 5. Select 1000 for the 'Width/Horizontal resolution' parameter.
 6. Select 1000 for the 'Height/Vertical resolution' parameter.
 7. For the 'Output extent' parmater select the '...' dropdown menu -> 'Calculate from Layer' -> Select the newly created layer from step 2.
