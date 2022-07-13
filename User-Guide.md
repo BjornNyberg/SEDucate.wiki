@@ -69,4 +69,4 @@ This will save a new image containing the contents of the current map view. For 
 
 ![Media6 (1)](https://user-images.githubusercontent.com/37108459/178708982-21bd58f0-02b3-4fc1-b4e1-1536d30b2198.gif)
 
-
+<img src="https://github.com/BjornNyberg/SEDucate/blob/main/Images/map_example.jpg" width="2000" height="400">
