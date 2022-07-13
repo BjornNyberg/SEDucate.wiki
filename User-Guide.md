@@ -38,6 +38,8 @@ _Note that if the 'Output Image Folder' or the 'Sedimentary Logs' field are left
 
 Each sedimentary log is individually saved in the user specified 'Output Image Folder' as jpg files. For ease of use, the sedimentary logs are also combined into 5 sedimentary log sections starting with the naming logs_x_x.jpg. 
 
+<img src="https://github.com/BjornNyberg/SEDucate/blob/main/Images/logs_example.jpg" width="2500" height="400">
+
 
 
 ## Create Print Layout
