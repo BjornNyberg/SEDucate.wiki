@@ -133,5 +133,5 @@ Once the map has been vectorize, we need to convert it to a raster using standar
 
 ![Media13](https://user-images.githubusercontent.com/37108459/178727698-e4c05428-e6aa-4b49-aab9-5a0948cf4123.gif)
 
-# Create New Sedimentary Logs
+# Create New Sedimentary Environment
 
