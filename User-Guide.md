@@ -100,7 +100,9 @@ There are several different methods to create a raster map. In this tutorial we 
 ## Step 3 - Edit the new vector layer
 Here we will create the different depositional environments based on the basemap. In this example we will map a simple channel belt and floodplain environment. 
 
-_**Note** - The raster image requires the correct code corresponding to each environment for the algorithm to recognize which sedimentary log sequence to create. Current environments supported are listed in the Table below but this is a simple csv file located in the SEDucate plugin folder of QGIS that may be edited and expanded by the user for each desired use._ 
+_**Note** - The raster image requires the correct code corresponding to each environment for the algorithm to recognize which sedimentary log sequence to create. Current subenvironments supported are listed in the Table below. This list can be expanded and include more subenvironments or facies by editing the csv file located in the SEDucate plugin folder of QGIS. The environment parameter contains the sedimentary structures to apply to a given environment based on grainsize distributions._ 
+
+<img src="https://github.com/BjornNyberg/SEDucate/blob/main/Images/codes.jpg" width="800" height="350">
 
 1. Select 'Toggle Editing' button that has the pencil symbol.
 
