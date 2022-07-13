@@ -158,6 +158,7 @@ The parameters defined above describe the basic grainsize profile and trend of t
 
 Once the algorithm is complete there will be a new message saying 'INFO - New x environment created with a raster code of x.' This new raster code has been added to the Table mentioned in the previous section. Now you can create a [new sedimentary environments map](https://github.com/BjornNyberg/SEDucate/wiki/User-Guide#create-new-sedimentary-maps) that contains the new raster code to apply the new depositional environment into a sedimentary log sequence. 
 
+![Media_15](https://user-images.githubusercontent.com/37108459/178797454-4363d643-3bbc-49a0-8746-183943a6ded6.gif)
 
 ## Delete Depositional Environment
 
