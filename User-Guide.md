@@ -73,4 +73,48 @@ This will save a new image containing the contents of the current map view. For 
 
 <img src="https://github.com/BjornNyberg/SEDucate/blob/main/Images/map_example.jpg" width="2000" height="400">
 
-# Creating your own sedimentary maps
+# Custom Sedimentary Maps
+
+The example sedimentary maps provided in the SEDucate plugin may not be suitable for a particular course curriculum or another modern example is more appropriate to align the field-work with the practicals and material being taught in the classroom. In that case, it may be useful to create your own sedimentary map using the following steps.
+
+## Step 1 - Load a Basemap
+
+The basemap is used as a reference map to digitize the sedimentary environments map used by the SEDucate plugin. The reference map may be satellite imagery, a paleogeographic map or a schematic illustration. For the purpose of this tutorial we will use the existing Google Satellite Imagery Basemap available within QGIS/SEDucate plugin. To do so, use the following steps:
+
+1. Click on the '2. Load Example' script.
+2. Check the 'Load Google Satellite Basemap' option -> Run
+3. Zoom to a desired location for mapping.
+
+## Step 2 - Create a new vector layer
+There are several different methods to create a raster map. In this tutorial we will show how to first create a vector file and convert that to a raster map for the SEDucate plugin using standard GIS tools. This is achieved by using the following procedure:
+
+1. Create a new layer by selecting 'Layers' -> 'Create Layer' -> 'New Shapefile Layer'
+2. Select a File name
+3. Select 'Polygon' for the Geometry type field.
+4. Select 'OK'
+
+## Step 3 - Edit the new vector layer
+Here we will create the different depositional environments based on the basemap. In this example we will map a simple channel belt and floodplain environment. 
+
+_**Note** - The raster image requires the correct code corresponding to each environment for the algorithm to recognize which sedimentary log sequence to create. Current environments supported are listed in the Table below but this is a simple csv file located in the SEDucate plugin folder of QGIS that may be edited and expanded by the user for each desired use._ 
+
+1. Select 'Toggle Editing' button that has the pencil symbol.
+
+   _Note - make sure to select the new vector layer in the Layers panel to start editing the layer._
+
+2. Select the 'Add Polygon Feature' button or Ctrl+. 
+3. Draw the feature on the map view by creating a series of vertices by clicking the left button. Close the polygon by right clicking!
+4. In the popup window of the Feature Attributes write the corresponding number of the environment that is mapped. In this simple case we will use code of 1 for the channel belt and a code of 2 for the floodplain. 
+5. Once all the features have been added, click the 'Toggle Editing' button again and save the edits.
+
+## Step 4 - Rasterize the map
+
+1. Search for the 'Rasterize' tool in the Processing Toolbox. 
+2. Select the Input Layer as the new vector layer from step 2.
+3. Select the 'ID' field for the parameter 'Field to use for a burn-in value [optional]'
+4. Select 'Pixels' in the 'Output raster size units' dropdown menu. This specifies that we will define the size of the new raster based on user-specified number of pixels that are defined in steps 5 and 6.
+5. Select 1000 for the 'Width/Horizontal resolution' parameter.
+6. Select 1000 for the 'Height/Vertical resolution' parameter.
+7. For the 'Output extent' parmater select the '...' dropdown menu -> 'Calculate from Layer' -> Select the newly created layer from step 2.
+8. Select 11 for the 'Assign a specified nodata value to output bands [optional]'.
+9. Click Run
