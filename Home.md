@@ -4,7 +4,7 @@ This wiki page contains information regarding the installation, workflow and use
 
 | Installation | User Guide |
 | ------------- | ------------- |
-| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Install.jpg" width="80" height="80">](https://github.com/BjornNyberg/SEDucate/wiki/Installation) | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/SEDucate/wiki/User-Guide) |
+| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Install.jpg" width="80" height="80">](https://github.com/BjornNyberg/SEDucate/wiki/1.-Installation) | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/SEDucate/wiki/3.-User-Guide) |
 
 ### Questions or need help?
 
